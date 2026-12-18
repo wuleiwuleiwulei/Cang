@@ -1,0 +1,14 @@
+MANIFEST.txt
+  h_ddbb67549260d8 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "2d476aa67336a7c16e956c443d64f906bf1507ee",
+  "prompts": {},
+  "humans": {
+    "h_ddbb67549260d8": {
+      "author": "w00997677 <wulei43@huawei.com>"
+    }
+  }
+}
